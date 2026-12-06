@@ -5,6 +5,12 @@
   "outputDirectory": ".",
   "headers": [
     {
+      "source": "/client-config.json",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, max-age=0" }
+      ]
+    },
+    {
       "source": "/index.wasm",
       "headers": [
         { "key": "Content-Type", "value": "application/wasm" }
