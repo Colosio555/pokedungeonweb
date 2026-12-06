@@ -1,6 +1,7 @@
 {
   "api_base_url": "https://renewal-him-sampling-attempts.trycloudflare.com",
   "api_seed_urls": [
-    "https://renewal-him-sampling-attempts.trycloudflare.com"
+    "https://renewal-him-sampling-attempts.trycloudflare.com",
+    "https://buried-tmp-freeware-previous.trycloudflare.com"
   ]
 }
